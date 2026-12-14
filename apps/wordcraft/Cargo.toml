@@ -69,7 +69,7 @@ open = "5"
 # workspace forbids. Already in the build through wgpu and AccessKit, at this version; this adds
 # only the `UI_ViewManagement` bindings, and `System_UserProfile` for the home region new
 # documents take their paper and units from (#838).
-windows = { version = "0.62", features = ["UI_ViewManagement", "System_UserProfile"] }
+windows = { version = "0.101", features = ["UI_ViewManagement", "System_UserProfile"] }
 # The clipboard's "Rich Text Format" and the names of its formats (#687, #833), which arboard
 # doesn't read. Already in the build through arboard, at this version.
 clipboard-win = { version = "5.4", features = ["std"] }
@@ -84,7 +84,7 @@ pollster = "1"
 # in the build through egui-winit, with the same features.
 arboard = { workspace = true, features = ["image-data"] }
 # The control server's random key.
-getrandom = "0.3"
+getrandom = "0.4"
 
 [target.'cfg(windows)'.dependencies]
 craft-update = { workspace = true }
