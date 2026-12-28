@@ -16,4 +16,4 @@ log = { workspace = true }
 [target.'cfg(windows)'.dependencies]
 # Already in the build (wgpu, AccessKit, the app's UISettings), at this version; this adds the
 # Spell Checking API and COM bindings.
-windows = { version = "0.62", features = ["Win32_Globalization", "Win32_System_Com"] }
+windows = { version = "0.101", features = ["Win32_Globalization", "Win32_System_Com"] }
